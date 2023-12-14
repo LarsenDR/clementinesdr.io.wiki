@@ -14,6 +14,8 @@ https://github.com/fventuri/gr-rtp
 
 https://github.com/fventuri/gr-osmosdr
 
+https://github.com/Tom-McDermott/Miscellaneous
+
 ### Website Links
 
 https://github.com/ka9q/ka9q-radio
