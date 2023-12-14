@@ -1,4 +1,11 @@
 # Background
+
+This project is base on the concept of USB based SDR receivers.  There are a large number of USB2 sdr available for years but becaue of the usb configuration the maximum bandwidth is limited.  
+
+This project is to build a USB based receiver using USB 3 and greater bandwidth devices.
+
 # Links
+
 ### Github Links
+
 ### Website Links
