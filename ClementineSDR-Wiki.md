@@ -8,21 +8,22 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 ### Github Links
 
-https://github.com/wittend/HF103-min
+**Witten, Dave**,  Kicad file for Crypress Devboard SDR (https://github.com/wittend/HF103-min)
 
-https://github.com/fventuri/gr-rtp
+**Ventruri, Franco**, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp_
 
-https://github.com/fventuri/gr-osmosdr
+**Ventruri, Franco**, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr
 
-https://github.com/Tom-McDermott/Miscellaneous
+**McDermott, Tom**, Code to go with McDermott video listed beloe, https://github.com/Tom-McDermott/Miscellaneous
 
-https://github.com/ka9q/ka9q-radio
+**Karn, Phil**, Github for ka9q-radio code, https://github.com/ka9q/ka9q-radio
 
 
 
 ### Website Links
 
-http://wsprdaemon.org/
+**Robbinet, Rob**, Wspr daemon code and other WSPR resources (works with Kiwisdr and ka9q-radio), http://wsprdaemon.org/
+
 
 ### Videos links
 
@@ -38,9 +39,9 @@ http://wsprdaemon.org/
 
 #### Tom N5EG
 
-https://www.youtube.com/watch?v=3UPhhbkz0Tw
+**McDermott, Tom** Getting started with ka9q-radio part 1, https://www.youtube.com/watch?v=3UPhhbkz0Tw
 
-https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s
+**McDermott, Tom** Episode 2 Getting started with ka9q-radio, https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s
 
 
 
