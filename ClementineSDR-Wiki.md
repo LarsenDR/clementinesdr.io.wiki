@@ -10,9 +10,9 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 **Witten, Dave**, KD0EAG,  Kicad file for Crypress Devboard SDR (https://github.com/wittend/HF103-min)
 
-**Ventruri, Franco**, K4V, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp_
+**Ventruri, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp_
 
-**Ventruri, Franco**, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr
+**Ventruri, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr
 
 **McDermott, Tom**, N5EG, Code to go with McDermott video listed beloe, https://github.com/Tom-McDermott/Miscellaneous
 
