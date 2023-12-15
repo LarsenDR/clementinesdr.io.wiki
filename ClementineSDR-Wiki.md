@@ -10,13 +10,13 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 **Witten, Dave**, KD0EAG,  Kicad file for Crypress Devboard SDR (https://github.com/wittend/HF103-min)
 
-**Ventruri, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp_
+**Ventruri, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
-**Ventruri, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr
+**Ventruri, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr)
 
-**McDermott, Tom**, N5EG, Code to go with McDermott video listed beloe, https://github.com/Tom-McDermott/Miscellaneous
+**McDermott, Tom**, N5EG, Code to go with McDermott video listed below, (https://github.com/Tom-McDermott/Miscellaneous)
 
-**Karn, Phil**, KA9Q, Github for ka9q-radio code, https://github.com/ka9q/ka9q-radio
+**Karn, Phil**, KA9Q, Github for ka9q-radio code, (https://github.com/ka9q/ka9q-radio)
 
 
 
@@ -40,9 +40,9 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 #### Tom N5EG
 
-**McDermott, Tom**, N5EG, Getting started with ka9q-radio part 1, https://www.youtube.com/watch?v=3UPhhbkz0Tw
+**McDermott, Tom**, N5EG, Getting started with ka9q-radio part 1, [Video](https://www.youtube.com/watch?v=3UPhhbkz0Tw)
 
-**McDermott, Tom**, N5EG, Episode 2 Getting started with ka9q-radio, https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s
+**McDermott, Tom**, N5EG, Episode 2 Getting started with ka9q-radio, [Video](https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s)
 
 
 
