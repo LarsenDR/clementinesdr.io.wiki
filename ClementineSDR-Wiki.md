@@ -38,3 +38,9 @@ http://wsprdaemon.org/
 
 #### Tom N5EG
 
+https://www.youtube.com/watch?v=3UPhhbkz0Tw
+
+https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s
+
+
+
