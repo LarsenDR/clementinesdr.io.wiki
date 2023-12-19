@@ -26,7 +26,7 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 **Robbinet, Rob**, AI6VN, Wspr daemon code and other WSPR resources (works with Kiwisdr and ka9q-radio), (http://wsprdaemon.org/)
 
-**Elmore, Clint**, KA7OEI, Resources for ka9q-radio,  (some pages out of date) (https://www.sdrutah.org/info/using_ka9q_radio.html)
+**Turner, Clint**, KA7OEI, Resources for ka9q-radio,  (some pages out of date) (https://www.sdrutah.org/info/using_ka9q_radio.html)
 
 ### Videos links
 
