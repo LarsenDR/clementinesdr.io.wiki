@@ -6,6 +6,8 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 # Overview
 
+The philosophy of this project is to utilize high speed large bandwidth USB I/O and do most of the signal processing in a multi core CPU.  The other idea is to use system service to process the data stream once and then multicast slice out the bits of spectrum in which the user is interested.
+
 # Links
 
 ### Github Links
