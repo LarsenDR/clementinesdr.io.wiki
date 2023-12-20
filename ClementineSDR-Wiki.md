@@ -8,6 +8,9 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 The philosophy of this project is to utilize high speed, large bandwidth USB I/O and perform most of the signal processing in a multi-core CPU.  The other idea is to use system services to process the data stream once and then multicast slices to divide out the bits of spectrum in which the user is interested.
 
+Current development has focused on receive only hardware. The receiver is a based on the Cypress high speed USB chip and a analog to digital chip to create the one very large data stream. The other important competent of the that Hardware board is the ability to time stamp the data stream so that we can record a specific time to the IQ stream.
+
+
 # Links
 
 ### Github Links
