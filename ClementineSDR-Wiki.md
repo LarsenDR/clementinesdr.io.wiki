@@ -6,17 +6,17 @@ This project is to build a USB based receiver using USB 3 and greater bandwidth 
 
 # Overview
 
-The philosophy of this project is to utilize high speed large bandwidth USB I/O and do most of the signal processing in a multi core CPU.  The other idea is to use system service to process the data stream once and then multicast slice out the bits of spectrum in which the user is interested.
+The philosophy of this project is to utilize high speed, large bandwidth USB I/O and perform most of the signal processing in a multi-core CPU.  The other idea is to use system services to process the data stream once and then multicast slices to divide out the bits of spectrum in which the user is interested.
 
 # Links
 
 ### Github Links
 
-**Witten, Dave**, KD0EAG,  Kicad file for Crypress Devboard SDR (https://github.com/wittend/HF103-min)
+**Witten, Dave**, KD0EAG,  Kicad file for Cypress Develop board SDR (https://github.com/wittend/HF103-min)
 
-**Ventruri, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
+**Venturi, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
-**Ventruri, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr)
+**Venturi, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr)
 
 **McDermott, Tom**, N5EG, Code to go with McDermott video listed below, (https://github.com/Tom-McDermott/Miscellaneous)
 
