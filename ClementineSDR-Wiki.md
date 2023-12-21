@@ -35,6 +35,10 @@ Current development has focused on receive only hardware. The receiver is a base
 
 **Turner, Clint**, KA7OEI, Resources for ka9q-radio,  (some pages out of date) (https://www.sdrutah.org/info/using_ka9q_radio.html)
 
+### Definitions
+
+Networking Working Group RFC 3550 RTP: A Transport Protocol for Real-Time Applications (https://datatracker.ietf.org/doc/html/rfc3550)
+
 ### Videos links
 
 #### ka9q-radio
