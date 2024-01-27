@@ -65,5 +65,5 @@ https://www.rfc-editor.org/rfc/rfc4286
 
 **McDermott, Tom**, N5EG, Episode 2 Getting started with ka9q-radio, [Video](https://www.youtube.com/watch?v=iPVvCNn0mBE&t=1288s)
 
-
+**McDermott, Tom**, N5EG, Episode 3 Getting started with ka9q-radio, [Video](https://www.youtube.com/watch?v=E76865qcZUo)
 
