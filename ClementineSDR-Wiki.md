@@ -1,12 +1,12 @@
 # Background
 
-This project is base on the concept of USB based SDR receivers.  There are a large number of USB2 SDRs available for years but because of the USB configuration the maximum bandwidth is limited.  
+This project is base on the concept of USB based SDR receivers.  There are a large number of USB2 SDRs available for years but because of the USB configuration, the maximum bandwidth is limited.  
 
 This project is to build a USB based receiver using USB 3 and greater bandwidth devices.
 
 # Overview
 
-The philosophy of this project is to utilize high speed, large bandwidth USB I/O and perform most of the signal processing in a multi-core CPU.  The other idea is to use system services to process the data stream once and then multicast slices to divide out the bits of spectrum in which the user is interested.
+The philosophy of this project is to utilize high speed, large bandwidth USB I/O and perform most of the signal processing in a multi-core computer.  The other idea is to use system services to process the data stream once and then multicast slices to divide out the bits of spectrum in which the user is interested.
 
 ![](https://github.com/LarsenDR/clementinesdr.io/blob/main/clementinesdr_rev1.png)
 
@@ -18,6 +18,8 @@ Current development has focused on receive only hardware. The receiver is a base
 ### Github Links
 
 **Witten, Dave**, KD0EAG,  Kicad file for Cypress Develop board SDR (https://github.com/wittend/HF103-min)
+
+**Venturi, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
 **Venturi, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
