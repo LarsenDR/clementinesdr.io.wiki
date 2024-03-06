@@ -41,7 +41,7 @@ Current development has focused on receive only hardware. The receiver is a base
 
 Networking Working Group RFC 3550 RTP: A Transport Protocol for Real-Time Applications (https://datatracker.ietf.org/doc/html/rfc3550)
 
-https://www.rfc-editor.org/rfc/rfc5110.html
+Overview of the Internet Multicast Routing Architecture (https://www.rfc-editor.org/rfc/rfc5110.html)
 
 https://www.rfc-editor.org/rfc/rfc4541
 
