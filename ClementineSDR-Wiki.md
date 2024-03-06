@@ -21,7 +21,9 @@ Current development has focused on receive only hardware. The receiver is a base
 
 **Venturi, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
-**Venturi, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (http://github.com/fventuri/gr-osmosdr)
+**Venturi, Franco**, K4VZ, Gnuradio module to handle osmosdr stream, (https://github.com/fventuri/gr-osmosdr)
+
+**Venturi, Franco**, K4VZ, Gnuradio module to view wide band spectrum, (https://github.com/fventuri/ka9q-web
 
 **McDermott, Tom**, N5EG, Code to go with McDermott video listed below, (https://github.com/Tom-McDermott/Miscellaneous)
 
