@@ -29,6 +29,7 @@ Current development has focused on receive only hardware. The receiver is a base
 
 **Karn, Phil**, KA9Q, Github for ka9q-radio code, (https://github.com/ka9q/ka9q-radio)
 
+**Robinett, Rob**, AI6VN, Github for wsprdaemon code://github.com/rrobinett/wsprdaemon
 
 
 ### Website Links
