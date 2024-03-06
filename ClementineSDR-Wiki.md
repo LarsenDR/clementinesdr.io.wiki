@@ -67,4 +67,4 @@ https://www.rfc-editor.org/rfc/rfc4286
 
 **McDermott, Tom**, N5EG, Episode 3 Getting started with ka9q-radio, [Video](https://www.youtube.com/watch?v=E76865qcZUo)
 
-**McDermott, Tom**, N5EG, Episode 3 Getting started with ka9q-radio, [Video](https://www.youtube.com/watch?v=K5ml2SuGNSs)
+**McDermott, Tom**, N5EG, Episode 4 Getting Started with ka9q radio - Wideband Spectral display, [Video](https://www.youtube.com/watch?v=K5ml2SuGNSs)
