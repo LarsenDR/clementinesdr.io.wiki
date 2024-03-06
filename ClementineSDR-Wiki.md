@@ -51,7 +51,8 @@ Considerations for Internet Group Management Protocol (IGMP) and Multicast Liste
 Internet Group Management Protocol (IGMP) / Multicast Listener Discovery (MLD)-Based Multicast Forwarding ("IGMP/MLD Proxying")
 (https://www.rfc-editor.org/rfc/rfc4605)
 
-https://www.rfc-editor.org/rfc/rfc4286
+Multicast Router Discovery
+(https://www.rfc-editor.org/rfc/rfc4286)
 
 ### Videos links
 
