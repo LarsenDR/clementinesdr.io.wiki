@@ -19,7 +19,7 @@ Current development has focused on receive only hardware. The receiver is a base
 
 **Witten, Dave**, KD0EAG,  Kicad file for Cypress Develop board SDR (https://github.com/wittend/HF103-min)
 
-**Venturi, Franco**, K4VZ, Cypress firmware, (https://github.com/fventuri/SDDC_FX3)
+**Venturi, Franco**, K4VZ, Cypress FX3 firmware, (https://github.com/fventuri/SDDC_FX3)
 
 **Venturi, Franco**, K4VZ, Gnuradio module to handle rtp stream, (https://github.com/fventuri/gr-rtp)
 
