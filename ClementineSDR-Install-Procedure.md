@@ -24,17 +24,13 @@ Beelink Ryzen 5 or Beelink Ryzen 7 or similar
 
 **Software**
 
---Simplest--
+***Simplest***
 
-1. wsprDaemon
-
-
-
+1. wsprDaemon [Github] (https://github.com/rrobinett/wsprdaemon)
 
 
 ```
-make
-sudo make install
+git clone https://github.com/rrobinett/wsprdaemon
 ```
 
 
