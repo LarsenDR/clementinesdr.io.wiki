@@ -15,9 +15,9 @@ The current prefer radio is **rx888MKII**  This radio meets these requirement bu
 
 **Computer**
 
-`
+```
 make
 sudo make install
-`
+```
 
 **Software**
