@@ -11,13 +11,26 @@ The radio system describe here is in active develop yet stable enough to contrib
 **Hardware:**
 There are several hardware receivers that can be used with the software.  The two requirements for a receiver is the use of **USB3** or greater and the ability to **inject a timing signal**.  These allow the receiver to capture 1-30 mHz for the software and know the signal is correct to micro Hz.
 
-The current prefer radio is **rx888MKII**  This radio meets these requirement but you must open case to a time jumper and change the pin switch to external timing signal. This usually require an addictional hole for the SMA of the timing jumper.  This receiver runs hot in the provided case.  
+The current prefer radio is **rx888MKII**  This radio meets these requirement but you must open case to a time jumper and change the pin switch to external timing signal. This usually require an addictional hole for the SMA of the timing jumper.  This receiver runs hot in the provided case. 
+
+
+**Antenna**
+
+Long wire 160-10 mHz
 
 **Computer**
 
-Beelink Ryzen 5 or Beelink Ryzen 7
+Beelink Ryzen 5 or Beelink Ryzen 7 or similar
 
 **Software**
+
+--Simplest--
+
+1. wsprDaemon
+
+
+
+
 
 ```
 make
