@@ -6,7 +6,7 @@ The equipment and software can be a general coverage receive radio as dependent 
 
 The radio system describe here is in active develop yet stable enough to contribute to ionospheric radio propagation science. while the software will work with a receiver as simple as an RTLSDR this receiver uses USB2 which limits the bandwidth that can be captured and the basic RTLSDR does not a way to access a timing signal. 
 
-Hardware:
+#Hardware#:
 There are several hardware receivers that can be used with the software.  The two requirements for a reciever is the use of USB3 or greater and the ability to inject a timing signal. 
 
 
