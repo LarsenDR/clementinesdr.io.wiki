@@ -26,7 +26,7 @@ Beelink Ryzen 5 or Beelink Ryzen 7 or similar
 
 ***Simplest***
 
-1. wsprDaemon [Github] (https://github.com/rrobinett/wsprdaemon)
+1. wsprDaemon [Github](https://github.com/rrobinett/wsprdaemon)
 
 
 ```
