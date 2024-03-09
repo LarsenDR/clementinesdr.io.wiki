@@ -15,9 +15,13 @@ The current prefer radio is **rx888MKII**  This radio meets these requirement bu
 
 **Computer**
 
+Beelink Ryzen 5 or Beelink Ryzen 7
+
+**Software**
+
 ```
 make
 sudo make install
 ```
 
-**Software**
+
