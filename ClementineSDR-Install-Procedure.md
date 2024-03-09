@@ -13,4 +13,6 @@ There are several hardware receivers that can be used with the software.  The tw
 
 The current prefer radio is **rx888MKII**  This radio meets these requirement but you must open case to a time jumper and change the pin switch to external timing signal. This usually require an addictional hole for the SMA of the timing jumper.  This receiver runs hot in the provided case.  
 
+**Computer**
 
+**Software**
