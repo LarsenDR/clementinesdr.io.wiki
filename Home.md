@@ -15,6 +15,7 @@ A number of receivers can be used with the included software.  However not all t
  
 > [!IMPORTANT]
 >The ionosphere interacts most strongly with VLF and HF.  The software can work with UHF and VHF but these frequencies depend less on the interaction with the ionospheric atmosphere.
+>To achieve the maximum frequency accuracy, timing data must be provided to the receiver,  crystal frequency are not sufficient. 
 
  
 ***Timing tools***
