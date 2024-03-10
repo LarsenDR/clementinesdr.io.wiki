@@ -13,6 +13,12 @@ There are several hardware receivers that can be used with the software.  The tw
 
 The current prefer radio is **rx888MKII**  This radio meets these requirement but you must open case to a time jumper and change the pin switch to external timing signal. This usually require an addictional hole for the SMA of the timing jumper.  This receiver runs hot in the provided case. 
 
+Procedure to add the timing jumper
+
+Most timing devices such as a Leo Bodnar mini by default  10,000 mHz
+
+The rx888MKII requires a 25,000 mHz signal so you will have to follow the procedure to change the output frequency on the timing device. Additionally, the Leo Bodnar put out too much signal.  you will need a 15 dB sma to sma attenator to a level that is compatable.
+
 
 **Antenna**
 
@@ -34,5 +40,5 @@ This installs a compatible version of wsprDaemon and ka9q-radio
 ```
 git clone https://github.com/rrobinett/wsprdaemon
 ```
-
+***Ask for help from Mike***
 
