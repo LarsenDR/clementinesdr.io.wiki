@@ -6,13 +6,13 @@
 
 **Parts**
 
-**Antenna**
+***Antenna***
 
-**Hardware Receiver**
+***Hardware Receiver***
 
-**Timing tools**
+***Timing tools***
 
-**Software**
+***Software***
 
 
 
