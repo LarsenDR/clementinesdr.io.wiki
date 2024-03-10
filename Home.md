@@ -1,4 +1,5 @@
 # Welcome to the Clementinesdr wiki! # 
+``IMPORTANT``
 
 **Clementinesdr** is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR).
 
@@ -12,7 +13,7 @@ This radio and any depends on the quality of the Antenna.  For these receivers a
 ***Hardware Receiver***
 A number of receivers can be used with the included software.  However not all the receivers are suitable for scientific use for two reasons.
  
-[!Important]
+[!IMPORTANT]
 
 The ionosphere interacts most strongly with VLF and HF.  The software can work with UHF and VHF but these frequencies depend less on the interaction with the ionospheric atmosphere.
 
