@@ -16,8 +16,8 @@
 
 
 
-[Simplest install example](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Install-Procedure)
+[**Simplest install example**](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Install-Procedure)
 
-[Resources](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Wiki)
+[**Resources**](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Wiki)
 
 
