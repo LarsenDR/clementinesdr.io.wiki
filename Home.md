@@ -2,7 +2,14 @@
 
 **Clementinesdr** is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR).
 
-Overview
+**Overview**
+
+**Parts**
+*Antenna*
+*Hardware Receiver*
+*Timing tools*
+*Software*
+
 
 
 [Simplest install example](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Install-Procedure)
