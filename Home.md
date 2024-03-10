@@ -5,7 +5,7 @@ Clementinesdr is a connected set of hardware and software that makes a state of 
 Overview
 
 
-[Simplest install example]()
+[Simplest install example](https://github.com/LarsenDR/clementinesdr.io/wiki/)
 [Resources](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Wiki)
 
 
