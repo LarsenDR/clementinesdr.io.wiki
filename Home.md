@@ -20,10 +20,11 @@ A number of receivers can be used with the included software.  However not all t
 
  
 ***Timing tools***
+An GNSS timing source is necessary to achieve the frequency accuracy required by the >`#0969DA` HamSci> propoagation science 
 
 ***Software***
 
-
+# References #
 
 [**Simplest install example**](https://github.com/LarsenDR/clementinesdr.io/wiki/ClementineSDR-Install-Procedure)
 
