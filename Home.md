@@ -1,7 +1,7 @@
 
 
 # References #
-e are specific settings to control this behavior, But it is best separate your radio network from you WiFi network. This >can be accomplished with the use of routers to divide your network into separate sub nets
+These are specific settings to control this behavior, But it is best separate your radio network from you WiFi network. This >can be accomplished with the use of routers to divide your network into separate sub nets
 
 # References #
 
