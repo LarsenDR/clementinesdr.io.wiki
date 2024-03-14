@@ -1,9 +1,12 @@
-# Welcome to the Clementinesdr wiki! # 
+# Welcome to the Multi-unit Networked Software Defined Radio System (MNSDRRS) wiki! # 
 
 
-**Clementinesdr** is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR).
+**Multi-unit Networked Software Defined Radio System (MNSDRRS)** is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR).  This name is not a clever acronym but a descriptive phrase for the radio system created.
 
 **Overview**
+The radio system uses USB3 or greater receiver which captures a very large full resolution IQ sample. The sample is then subsample to extract hundreds of subsamples in specific points in the spectrum each can different modulations.  The system is designed ins components that can be on the same computer or on many separate radios.   
+
+
 
 **Parts**
 
@@ -12,6 +15,9 @@ This radio and any depends on the quality of the Antenna.  For these receivers a
 
 ***Hardware Receiver***
 A number of receivers can be used with the included software.  However not all the receivers are suitable for scientific use for two reasons.
+
+
+
  
 > [!IMPORTANT]
 >1. The ionosphere interacts most strongly with VLF and HF.  The software can work with UHF and VHF but these frequencies depend less on the interaction with the ionospheric atmosphere.
@@ -20,7 +26,7 @@ A number of receivers can be used with the included software.  However not all t
 
  
 ***Timing tools***
-An GNSS timing source is necessary to achieve the frequency accuracy required by the **HamSci** propoagation science. 
+An GNSS timing source is necessary to achieve the frequency accuracy required by the **HamSci** propagation science. 
 
 ***Computer***
 This radio system run on a small Linux computer, while Raspberry Pi computer can handle smaller bandwidths,  the system work best of very capable Linux computers with more that 12 or more cores.    
