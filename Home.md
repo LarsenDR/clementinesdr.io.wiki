@@ -8,7 +8,7 @@ The radio system uses USB3 or greater receiver which captures a very large full 
 
 
 
-*Parts*
+# Parts #
 
 ***Antenna***
 This radio and any depends on the quality of the Antenna.  For these receivers a broad-banded wire antenna usually work the best.
