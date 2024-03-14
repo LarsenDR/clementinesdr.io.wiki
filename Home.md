@@ -4,7 +4,11 @@
 **Multi-unit Networked Software Defined Radio System (MNSDRRS)** is a connected set of hardware and software that makes a state of the art Software Defined Receiver (SDR).  This name is not a clever acronym but a descriptive phrase for the radio system created.
 
 **Overview**
-The radio system uses USB3 or greater receiver which captures a very large full resolution IQ sample. The sample is then subsample to extract hundreds of subsamples in specific points in the spectrum each can different modulations.  The system is designed ins components that can be on the same computer or on many separate radios.   
+The radio system uses a USB3 or greater receiver, which captures a very large full resolution IQ sample. The sample is then subsampled to extract hundreds of subsamples at specific points in the spectrum.  Each can be decode using different modulations.  The system is designed in components that work on these samples, that can be processed on the same computer or on many separate computers. 
+
+This system is design to monitor activity in the radio system as opposed to interacting with a single sample.
+
+As an example, we are using the radio system to monitor to all wspr frequencies in the HF, decode the packet and upload them to a computer database for analysis.    
 
 
 
